@@ -2,6 +2,11 @@
     .DESCRIPTION
     This function will get AzureAD roles and their members.
 
+    .EXAMPLE
+    $results =Get-msgDirectoryRoleMembers
+    $results | select userprincipalname, givenname, surname, role | export-csv .\results.csv -nti
+    This will list all AzureAD roles and their members with detailed properties.
+
     .Link
     https://github.com/TheTaylorLee/AdminToolbox
 #>
@@ -9,7 +14,7 @@
 function Get-msgDirectoryRoleMembers {
 
     [CmdletBinding()]
-    Param (
+    param (
     )
 
     #Confirm pre-requisites are met.
