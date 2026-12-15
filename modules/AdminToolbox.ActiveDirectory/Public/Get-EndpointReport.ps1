@@ -16,7 +16,7 @@
 
 function Get-EndpointReport {
 
-    [CmdletBinding(SupportsShouldProcess)]
+    [CmdletBinding()]
 
     param (
     )
